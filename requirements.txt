@@ -13,3 +13,6 @@ pyvista
 
 # Blender scripting (optional)
 bpy
+requests
+pvlib
+shapely
