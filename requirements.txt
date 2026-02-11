@@ -1,0 +1,15 @@
+# Core scientific stack
+numpy
+scipy
+pandas
+
+# Visualization
+matplotlib
+plotly
+
+# 3D / geometry
+trimesh
+pyvista
+
+# Blender scripting (optional)
+bpy
